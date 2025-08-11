@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+}
+
+div.container {
+    display: flex;
+    background-color: black;
+    color: white;
+    gap: 15%;
+    padding: 20px;
+    
+}
+div.text {
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: center;
+}
+
+div.header {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    display: flex;
+    gap: 20%;
+}
+div.text {
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: center;
+}
+span.text {
+    gap: 5%;
+}
+div.profil-card {
+    background-color: black;
+    color: white;
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    max-width: fit-content;
+}
+div.box-content {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 80px;
+}
+h2 {
+    color: white;
+}
+p { 
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 0%;
+}
+div h2 {
+    background-color: black;
+    text-align: center;
+    padding: 90px;
+}
+
